@@ -101,7 +101,7 @@
           "title": "Seasons",
           "items": [
             {
-              "name": "Iced orange / apple espresso",
+              "name": "Iced orange espresso",
               "price": 90
             },
             {
@@ -188,7 +188,7 @@
               "price": 100
             },
             {
-              "name": "Tangmo (watermelon)",
+              "name": "Watermelon",
               "price": 100
             }
           ]
