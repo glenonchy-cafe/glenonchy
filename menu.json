@@ -19,7 +19,7 @@
             },
             {
               "name": "Macchiato / Piccolo",
-              "price": 75
+              "price": "75 / 95"
             },
             {
               "name": "Con panna",
@@ -65,7 +65,7 @@
             },
             {
               "name": "Flat white",
-              "hot": 75,
+              "hot": 70,
               "cold": 75
             },
             {
@@ -101,7 +101,7 @@
           "title": "Seasons",
           "items": [
             {
-              "name": "Iced orange / apple espresso",
+              "name": "Iced orange espresso",
               "price": 90
             },
             {
@@ -147,7 +147,7 @@
           "items": [
             {
               "name": "Chocolate · Cocoa",
-              "price": "100/90 · 120/95",
+              "price": "110/85 · 130/95",
               "check": true
             },
             {
@@ -156,15 +156,15 @@
             },
             {
               "name": "Strawberry milk",
-              "price": 80
+              "price": 85
             },
             {
               "name": "Black tea",
-              "price": 65
+              "price": 80
             },
             {
               "name": "Milk tea",
-              "price": 75
+              "price": 85
             },
             {
               "name": "Lemon tea",
@@ -172,7 +172,7 @@
             },
             {
               "name": "Iced lemon / honey",
-              "price": "70 / 80"
+              "price": "90 / 95"
             }
           ]
         },
@@ -180,15 +180,15 @@
           "title": "Smoothies",
           "items": [
             {
-              "name": "Strawberry / Blueberry",
-              "price": 100
+              "name": "Strawberry / Mixed berry",
+              "price": "110 / 120"
             },
             {
               "name": "Mojito",
               "price": 100
             },
             {
-              "name": "Tangmo (watermelon)",
+              "name": "Watermelon",
               "price": 100
             }
           ]

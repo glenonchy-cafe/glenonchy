@@ -94,13 +94,11 @@ body{
 main{max-width:760px;margin:0 auto;padding:18px 16px 32px}
 .panel[hidden]{display:none}
 
-/* Menu tab: the blackboard in a wood frame */
+/* Menu tab: the blackboard (the image has its own wood frame) */
 .board{
   display:block;
-  border:10px solid var(--wood);
-  border-radius:6px;
-  background:#111;
-  box-shadow:0 0 0 2px #4a321e, 0 14px 30px rgba(0,0,0,.45);
+  border-radius:4px;
+  box-shadow:0 14px 30px rgba(0,0,0,.45);
   line-height:0;
 }
 .board img{width:100%;height:auto;display:block}
