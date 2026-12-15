@@ -431,19 +431,15 @@
           "title": "Dessert",
           "items": [
             {
-              "name": "Scone cranberries",
-              "price": 60
-            },
-            {
               "name": "Basque Burnt Cheese cake",
               "price": 150
             },
             {
-              "name": "Cheese cake - Chocolate Blend Oreo",
+              "name": "Biscoff Caramel Cheesecake",
               "price": 180
             },
             {
-              "name": "Cheese cake - Matcha Cranberries",
+              "name": "Cheese cake - Chocolate Blend Oreo",
               "price": 180
             },
             {
@@ -451,16 +447,24 @@
               "price": 180
             },
             {
+              "name": "Cheese cake - Matcha Cranberries",
+              "price": 180
+            },
+            {
               "name": "Cheese cake - Matcha Chocolate Ganache",
               "price": 180
             },
             {
-              "name": "Double Dark Chocolate Cookies",
-              "price": 85
+              "name": "Chocolate Cake",
+              "price": 150
             },
             {
-              "name": "Double Dark Chocolate Cookies Tart",
-              "price": 100
+              "name": "Toffee Cake",
+              "price": 90
+            },
+            {
+              "name": "Fruitcake",
+              "price": 120
             },
             {
               "name": "Caramel dark chocolate tart",
@@ -471,9 +475,105 @@
               "price": 550
             },
             {
-              "name": "Chocolate Cake",
-              "price": 150
+              "name": "Double Dark Chocolate Cookies Tart",
+              "price": 100
             },
+            {
+              "name": "Double Dark Chocolate Cookies",
+              "price": 85
+            },
+            {
+              "name": "Plain Croissant",
+              "price": 100
+            },
+            {
+              "name": "Plain Croissant ราดคาราเมล",
+              "price": 115
+            },
+            {
+              "name": "Plain Croissant ราดช็อกโกแลต",
+              "price": 120
+            },
+            {
+              "name": "Plain Croissant ham cheese",
+              "price": 140
+            },
+            {
+              "name": "Croffle",
+              "price": 50,
+              "note": "ครอฟเฟิล"
+            },
+            {
+              "name": "Croffle Caramel",
+              "price": 60
+            },
+            {
+              "name": "Croffle Chocolate",
+              "price": 70
+            },
+            {
+              "name": "มาชเมโล่ชอควอฟเฟิล",
+              "price": 90,
+              "hidden": true
+            },
+            {
+              "name": "Scone cranberries",
+              "price": 60
+            },
+            {
+              "name": "Scone Kiwi",
+              "price": 60,
+              "hidden": true
+            },
+            {
+              "name": "Scone Ham&Cheese",
+              "price": 60,
+              "hidden": true
+            },
+            {
+              "name": "Cranberry Cream Cheese Bun",
+              "price": 80,
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "title": "Dim Sum",
+          "items": [
+            {
+              "name": "ขนมจีบหมู (4 ลูก)",
+              "price": 55
+            },
+            {
+              "name": "ขนมจีบกุ้ง (3 ลูก)",
+              "price": 65
+            },
+            {
+              "name": "สาหร่ายห่อกุ้ง (3 ลูก)",
+              "price": 65
+            },
+            {
+              "name": "แฮกึ๊น 3 ชิ้น",
+              "price": 65,
+              "hidden": true
+            },
+            {
+              "name": "ซาลาเปาหมูแดง",
+              "price": 45
+            },
+            {
+              "name": "ซาลาเปาหมูสับไข่ต้ม",
+              "price": 45
+            },
+            {
+              "name": "ซาลาเปาคัสตาร์ดไข่เค็ม",
+              "price": 45
+            }
+          ]
+        },
+        {
+          "title": "Others",
+          "items": [
             {
               "name": "Sandwich Ham Cheese",
               "price": 60,
@@ -484,112 +584,12 @@
               "price": 30
             },
             {
-              "name": "Croffle",
-              "price": 50,
-              "note": "ครอฟเฟิล"
+              "name": "BBQ Chicken Wing",
+              "price": 150
             },
-            {
-              "name": "Croffle Chocolate",
-              "price": 70
-            },
-            {
-              "name": "Croffle Caramel",
-              "price": 60
-            },
-            {
-              "name": "Plain Croissant",
-              "price": 100
-            },
-            {
-              "name": "Plain Croissant ham cheese",
-              "price": 140
-            },
-            {
-              "name": "Plain Croissant ราดช็อกโกแลต",
-              "price": 120
-            },
-            {
-              "name": "Plain Croissant ราดคาราเมล",
-              "price": 115
-            },
-            {
-              "name": "Fruitcake",
-              "price": 120
-            },
-            {
-              "name": "Biscoff Caramel Cheesecake",
-              "price": 180
-            },
-            {
-              "name": "Toffee Cake",
-              "price": 90
-            },
-            {
-              "name": "Scone Kiwi",
-              "price": 60,
-              "hidden": true
-            },
-            {
-              "name": "Cranberry Cream Cheese Bun",
-              "price": 80,
-              "hidden": true
-            },
-            {
-              "name": "Scone Ham&Cheese",
-              "price": 60,
-              "hidden": true
-            },
-            {
-              "name": "มาชเมโล่ชอควอฟเฟิล",
-              "price": 90,
-              "hidden": true
-            }
-          ]
-        },
-        {
-          "title": "Dim Sum",
-          "items": [
-            {
-              "name": "ขนมจีบกุ้ง (3 ลูก)",
-              "price": 65
-            },
-            {
-              "name": "ซาลาเปาหมูสับไข่ต้ม",
-              "price": 45
-            },
-            {
-              "name": "ขนมจีบหมู (4 ลูก)",
-              "price": 55
-            },
-            {
-              "name": "ซาลาเปาคัสตาร์ดไข่เค็ม",
-              "price": 45
-            },
-            {
-              "name": "สาหร่ายห่อกุ้ง (3 ลูก)",
-              "price": 65
-            },
-            {
-              "name": "ซาลาเปาหมูแดง",
-              "price": 45
-            },
-            {
-              "name": "แฮกึ๊น 3 ชิ้น",
-              "price": 65,
-              "hidden": true
-            }
-          ]
-        },
-        {
-          "title": "Others",
-          "items": [
             {
               "name": "ไข่ลวก",
               "price": 20
-            },
-            {
-              "name": "BBQ Chicken Wing",
-              "price": 150
             },
             {
               "name": "ไข่",
