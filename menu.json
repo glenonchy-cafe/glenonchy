@@ -422,48 +422,6 @@
       ],
       "_source": "Synced from Silom POS, Glenonchy branch, category 'POS-Non Coffee' (the shop's main prices), 2026-12-15. name = English part of the POS name, note = Thai part."
     },
-    "dimsum": {
-      "title": "Dimsum",
-      "intro": "Steamed and fried, fresh from the basket.",
-      "placeholder": true,
-      "sections": [
-        {
-          "title": "Steamed",
-          "items": [
-            {
-              "name": "Dimsum item 1",
-              "price": "—",
-              "placeholder": true
-            },
-            {
-              "name": "Dimsum item 2",
-              "price": "—",
-              "placeholder": true
-            },
-            {
-              "name": "Dimsum item 3",
-              "price": "—",
-              "placeholder": true
-            }
-          ]
-        },
-        {
-          "title": "Fried",
-          "items": [
-            {
-              "name": "Dimsum item 4",
-              "price": "—",
-              "placeholder": true
-            },
-            {
-              "name": "Dimsum item 5",
-              "price": "—",
-              "placeholder": true
-            }
-          ]
-        }
-      ]
-    },
     "bites": {
       "title": "Bites",
       "intro": "Bakes, toasts and small plates to go with your cup.",

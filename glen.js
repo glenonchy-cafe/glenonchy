@@ -1,6 +1,8 @@
 (function(){
   // Tabs live in the URL hash (#coffee, #noncoffee, ...). Item data comes from menu.json.
-  var TABS = ['menu','coffee','noncoffee','dimsum','bites'];
+  // Coffee is hidden for now; add 'coffee' back here and drop `hidden` on its link in index.html.
+  var TABS = ['menu','noncoffee','bites'];
+  var DEFAULT_TAB = 'menu';
   var data = null;
   var list = document.getElementById('tab-list');
   var board = document.getElementById('tab-menu');
@@ -61,8 +63,8 @@
   }
 
   function show(){
-    var key = (location.hash || '#menu').slice(1);
-    if (TABS.indexOf(key) < 0) key = 'menu';
+    var key = (location.hash || '#' + DEFAULT_TAB).slice(1);
+    if (TABS.indexOf(key) < 0) key = DEFAULT_TAB;
     document.querySelectorAll('.tabs a').forEach(function(a){
       if (a.getAttribute('data-tab') === key) a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');

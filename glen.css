@@ -92,7 +92,7 @@ body{
 
 /* ---------- layout ---------- */
 main{max-width:760px;margin:0 auto;padding:18px 16px 32px}
-.panel[hidden]{display:none}
+.panel[hidden],.tabs a[hidden]{display:none}
 
 /* Menu tab: the blackboard (the image has its own wood frame) */
 .board{
@@ -114,6 +114,7 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 32px}
   background:rgba(255,255,255,.025);
 }
 .jump-card:hover{border-color:var(--butter)}
+.jump-card:last-child:nth-child(odd){grid-column:1/-1}
 .jump-card .ico{font-size:24px}
 .jump-card b{font-family:'Cabin Sketch',cursive;font-size:22px;font-weight:700}
 .jump-card small{color:var(--chalk-dim);font-size:13px}
