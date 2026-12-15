@@ -425,7 +425,7 @@
     "bites": {
       "title": "Bites",
       "intro": "Cakes, bakes, dim sum and small plates to go with your cup.",
-      "_source": "Synced from Silom POS, Glenonchy branch: items sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Order = best sellers first. hidden = no sales 2026-09-16 to 2026-12-15.",
+      "_source": "Synced from Silom POS (Sales by Product (PLU) report), Glenonchy branch: every product option sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Options of one product sit together; groups ordered by sales. hidden = no sales 2026-09-16 to 2026-12-15.",
       "sections": [
         {
           "title": "Dessert",
@@ -435,16 +435,57 @@
               "price": 60
             },
             {
+              "name": "Basque Burnt Cheese cake",
+              "price": 150
+            },
+            {
+              "name": "Cheese cake - Chocolate Blend Oreo",
+              "price": 180
+            },
+            {
+              "name": "Cheese cake - Matcha Cranberries",
+              "price": 180
+            },
+            {
+              "name": "Cheese cake - Chocolate Ganache",
+              "price": 180
+            },
+            {
+              "name": "Cheese cake - Matcha Chocolate Ganache",
+              "price": 180
+            },
+            {
               "name": "Double Dark Chocolate Cookies",
               "price": 85
+            },
+            {
+              "name": "Double Dark Chocolate Cookies Tart",
+              "price": 100,
+              "hidden": true
             },
             {
               "name": "Caramel dark chocolate tart",
               "price": 150
             },
             {
-              "name": "Basque Burnt Cheese cake",
+              "name": "Caramel dark chocolate tart ถาด",
+              "price": 550
+            },
+            {
+              "name": "Chocolate Cake",
               "price": 150
+            },
+            {
+              "name": "Sandwich Ham Cheese",
+              "price": 60
+            },
+            {
+              "name": "Sandwich Ham Cheese อบร้อน",
+              "price": 60
+            },
+            {
+              "name": "Sandwich Ham",
+              "price": 30
             },
             {
               "name": "Croffle",
@@ -452,22 +493,29 @@
               "note": "ครอฟเฟิล"
             },
             {
-              "name": "Cheese cake - Chocolate Blend Oreo",
-              "price": 160,
-              "hidden": true
+              "name": "Croffle Chocolate",
+              "price": 70
+            },
+            {
+              "name": "Croffle Caramel",
+              "price": 60
             },
             {
               "name": "Plain Croissant",
               "price": 100
             },
             {
-              "name": "Sandwich Ham",
-              "price": 30,
-              "hidden": true
+              "name": "Plain Croissant ham cheese",
+              "price": 140
             },
             {
-              "name": "Sandwich Ham Cheese",
-              "price": 60
+              "name": "Plain Croissant ราดช็อกโกแลต",
+              "price": 120
+            },
+            {
+              "name": "Plain Croissant ราดคาราเมล",
+              "price": 115,
+              "hidden": true
             },
             {
               "name": "Fruitcake",
@@ -479,7 +527,7 @@
             },
             {
               "name": "Toffee Cake",
-              "price": 80
+              "price": 90
             },
             {
               "name": "Scone Kiwi",
@@ -488,12 +536,7 @@
             },
             {
               "name": "Cranberry Cream Cheese Bun",
-              "price": 90,
-              "hidden": true
-            },
-            {
-              "name": "Double Dark Chocolate Cookies Tart",
-              "price": 100,
+              "price": 80,
               "hidden": true
             },
             {
@@ -550,13 +593,13 @@
               "price": 20
             },
             {
+              "name": "BBQ Chicken Wing",
+              "price": 150
+            },
+            {
               "name": "ไข่",
               "price": 10,
               "hidden": true
-            },
-            {
-              "name": "BBQ Chicken Wing",
-              "price": 150
             }
           ]
         }
