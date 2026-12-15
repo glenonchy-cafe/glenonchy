@@ -425,7 +425,7 @@
     "bites": {
       "title": "Bites",
       "intro": "Cakes, bakes, dim sum and small plates to go with your cup.",
-      "_source": "Synced from Silom POS, Glenonchy branch: items sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Order = best sellers first.",
+      "_source": "Synced from Silom POS, Glenonchy branch: items sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Order = best sellers first. hidden = no sales 2026-09-16 to 2026-12-15.",
       "sections": [
         {
           "title": "Dessert",
@@ -453,7 +453,8 @@
             },
             {
               "name": "Cheese cake - Chocolate Blend Oreo",
-              "price": 160
+              "price": 160,
+              "hidden": true
             },
             {
               "name": "Plain Croissant",
@@ -461,7 +462,8 @@
             },
             {
               "name": "Sandwich Ham",
-              "price": 30
+              "price": 30,
+              "hidden": true
             },
             {
               "name": "Sandwich Ham Cheese",
@@ -481,23 +483,28 @@
             },
             {
               "name": "Scone Kiwi",
-              "price": 60
+              "price": 60,
+              "hidden": true
             },
             {
               "name": "Cranberry Cream Cheese Bun",
-              "price": 90
+              "price": 90,
+              "hidden": true
             },
             {
               "name": "Double Dark Chocolate Cookies Tart",
-              "price": 100
+              "price": 100,
+              "hidden": true
             },
             {
               "name": "Scone Ham&Cheese",
-              "price": 60
+              "price": 60,
+              "hidden": true
             },
             {
               "name": "มาชเมโล่ชอควอฟเฟิล",
-              "price": 90
+              "price": 90,
+              "hidden": true
             }
           ]
         },
@@ -530,7 +537,8 @@
             },
             {
               "name": "แฮกึ๊น 3 ชิ้น",
-              "price": 65
+              "price": 65,
+              "hidden": true
             }
           ]
         },
@@ -543,7 +551,8 @@
             },
             {
               "name": "ไข่",
-              "price": 10
+              "price": 10,
+              "hidden": true
             },
             {
               "name": "BBQ Chicken Wing",
