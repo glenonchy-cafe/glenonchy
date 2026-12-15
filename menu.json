@@ -476,11 +476,8 @@
             },
             {
               "name": "Sandwich Ham Cheese",
-              "price": 60
-            },
-            {
-              "name": "Sandwich Ham Cheese อบร้อน",
-              "price": 60
+              "price": 60,
+              "note": "อบร้อน on request"
             },
             {
               "name": "Sandwich Ham",
