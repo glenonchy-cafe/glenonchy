@@ -308,7 +308,7 @@
               "img": "images/noncoffee/mango-smoothies.jpg"
             },
             {
-              "name": "Passion Fruit Smooties",
+              "name": "Passion Fruit Smoothies",
               "price": 100,
               "note": "เสาวรส สมูทตี้"
             },
@@ -334,7 +334,7 @@
           "title": "Soda & lemon",
           "items": [
             {
-              "name": "Iced Honey Lemon Sparking",
+              "name": "Iced Honey Lemon Sparkling",
               "price": 95,
               "note": "น้ำมะนาวน้ำผึ้งโซดา",
               "img": "images/noncoffee/honey-lemon-sparkling.jpg"
@@ -390,7 +390,7 @@
               "price": 20
             },
             {
-              "name": "Minere",
+              "name": "Mineral Water",
               "price": 20,
               "note": "น้ำดื่ม"
             }
