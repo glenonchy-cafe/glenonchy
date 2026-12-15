@@ -425,7 +425,7 @@
     "bites": {
       "title": "Bites",
       "intro": "Cakes, bakes, dim sum and small plates to go with your cup.",
-      "_source": "Synced from Silom POS (Sales by Product (PLU) report), Glenonchy branch: every product option sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Options of one product sit together; groups ordered by sales. hidden = no sales 2026-09-16 to 2026-12-15.",
+      "_source": "Synced from Silom POS (Sales by Product (PLU) report), Glenonchy branch: every product option sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Options of one product sit together; groups ordered by sales. Options of a product (topping/flavour/size) are never hidden. hidden = no sales 2026-09-16 to 2026-12-15.",
       "sections": [
         {
           "title": "Dessert",
@@ -460,8 +460,7 @@
             },
             {
               "name": "Double Dark Chocolate Cookies Tart",
-              "price": 100,
-              "hidden": true
+              "price": 100
             },
             {
               "name": "Caramel dark chocolate tart",
