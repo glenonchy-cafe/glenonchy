@@ -1,8 +1,8 @@
 (function(){
   // Tabs live in the URL hash (#coffee, #noncoffee, ...). Item data comes from menu.json.
-  // Menu (blackboard) and Coffee are hidden for now; add them back here and drop `hidden` on their links in index.html.
-  var TABS = ['noncoffee','bites'];
-  var DEFAULT_TAB = 'noncoffee';
+  // Coffee is hidden for now; add 'coffee' back here and drop `hidden` on its link in index.html.
+  var TABS = ['menu','noncoffee','bites'];
+  var DEFAULT_TAB = 'menu';
   var data = null;
   var list = document.getElementById('tab-list');
   var board = document.getElementById('tab-menu');
