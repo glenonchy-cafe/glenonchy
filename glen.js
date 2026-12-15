@@ -7,6 +7,11 @@
   var list = document.getElementById('tab-list');
   var board = document.getElementById('tab-menu');
 
+  function nameHtml(n){
+    var p = String(n).split(' | ');
+    if (p.length < 2) return esc(n);
+    return esc(p[0]) + ' <span class="th">| ' + esc(p.slice(1).join(' | ')) + '</span>';
+  }
   function esc(s){
     return String(s).replace(/[&<>"]/g, function(c){
       return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];
@@ -42,7 +47,7 @@
             : '<span class="thumb blank" aria-hidden="true"></span>';
         }
         h += '<div class="row' + (it.placeholder ? ' ph' : '') + (withImg ? ' has-thumb' : '') + '">' + thumb +
-          '<span class="name">' + esc(it.name) +
+          '<span class="name">' + nameHtml(it.name) +
           (it.note ? '<span class="note">(' + esc(it.note) + ')</span>' : '') +
           (it.check ? '<span class="check" title="Price to confirm">check</span>' : '') +
           '</span><span class="dots"></span><span class="prices">' + priceHtml(it) + '</span></div>';
