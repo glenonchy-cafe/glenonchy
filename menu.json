@@ -146,27 +146,25 @@
           "title": "Chocolate & cocoa",
           "items": [
             {
-              "name": "Chocolate Signature",
+              "name": "Chocolate Signature | ช็อกโกแลตซิกเนเจอร์",
               "price": 130,
-              "note": "ชอคโกแลตซิกเนเจอร์",
               "img": "images/noncoffee/chocolate-signature.jpg"
             },
             {
-              "name": "Cocoa",
+              "name": "Cocoa | โกโก้",
               "price": 95,
-              "note": "โกโก้",
               "img": "images/noncoffee/cocoa.jpg"
             },
             {
-              "name": "Black Cocoa",
+              "name": "Black Cocoa | แบล็คโกโก้",
               "price": 90
             },
             {
-              "name": "Salted Caramel Cocoa&Whipping",
+              "name": "Salted Caramel Cocoa & Whipping | โกโก้คาราเมลเค็มวิปครีม",
               "price": 120
             },
             {
-              "name": "ชาเขียวโกโก้",
+              "name": "Green Tea Cocoa | ชาเขียวโกโก้",
               "price": 95
             }
           ]
@@ -175,29 +173,25 @@
           "title": "Matcha & hojicha",
           "items": [
             {
-              "name": "Matcha Latte",
+              "name": "Matcha Latte | มัทฉะลาเต้",
               "price": 95,
-              "note": "มัทฉะลาเต้",
               "img": "images/noncoffee/matcha-latte.jpg"
             },
             {
-              "name": "Pure Matcha",
-              "price": 95,
-              "note": "เพียวมัทฉะ"
+              "name": "Pure Matcha | เพียวมัทฉะ",
+              "price": 95
             },
             {
-              "name": "Dirty Matcha",
+              "name": "Dirty Matcha | เดอร์ตี้มัทฉะ",
               "price": 105
             },
             {
-              "name": "Hojicha Latte",
-              "price": 95,
-              "note": "โฮจิฉะลาเต้"
+              "name": "Hojicha Latte | โฮจิฉะลาเต้",
+              "price": 95
             },
             {
-              "name": "Pure Hojicha",
-              "price": 95,
-              "note": "เพียวโฮจิฉะ"
+              "name": "Pure Hojicha | เพียวโฮจิฉะ",
+              "price": 95
             }
           ]
         },
@@ -205,47 +199,41 @@
           "title": "Tea",
           "items": [
             {
-              "name": "Thai Tea",
+              "name": "Thai Tea | ชาไทย",
               "price": 85,
-              "note": "ชาไทย แก้ว",
               "img": "images/noncoffee/thai-tea.jpg"
             },
             {
-              "name": "ชาไทย Ready to drink",
+              "name": "Thai Tea Ready to Drink | ชาไทยพร้อมดื่ม",
               "price": 75,
               "img": "images/noncoffee/thai-tea-rtd.jpg"
             },
             {
-              "name": "Assam Black Tea",
-              "price": 80,
-              "note": "ชาดำอัสสัม"
+              "name": "Assam Black Tea | ชาดำอัสสัม",
+              "price": 80
             },
             {
-              "name": "Assam Milk Tea",
-              "price": 100,
-              "note": "ชาอัสสัมนม"
+              "name": "Assam Milk Tea | ชาอัสสัมนม",
+              "price": 100
             },
             {
-              "name": "Green Tea",
-              "price": 65,
-              "note": "ชาเขียว"
+              "name": "Green Tea | ชาเขียว",
+              "price": 65
             },
             {
-              "name": "Tea",
-              "price": 75,
-              "note": "ชา"
+              "name": "Tea | ชา",
+              "price": 75
             },
             {
-              "name": "Flower tea",
-              "price": 70,
-              "note": "ชาผลไม้"
+              "name": "Flower Tea | ชาผลไม้",
+              "price": 70
             },
             {
-              "name": "อู่หลง",
+              "name": "Oolong Tea | ชาอู่หลง",
               "price": 200
             },
             {
-              "name": "น้ำเก็กฮวย",
+              "name": "Chrysanthemum Tea | น้ำเก็กฮวย",
               "price": 25,
               "img": "images/noncoffee/chrysanthemum.jpg"
             }
@@ -255,28 +243,26 @@
           "title": "Milk",
           "items": [
             {
-              "name": "Milk caramel",
+              "name": "Caramel Milk | นมคาราเมล",
               "price": 85,
-              "note": "นม คาราเมล เย็น",
               "img": "images/noncoffee/milk-caramel.jpg"
             },
             {
-              "name": "Biscoff caramel milk",
+              "name": "Biscoff Caramel Milk | นมคาราเมลบิสคอฟ",
               "price": 120
             },
             {
-              "name": "Fresh Milk",
+              "name": "Fresh Milk | นมสด",
               "price": 80,
-              "note": "นมสด",
               "img": "images/noncoffee/fresh-milk.jpg"
             },
             {
-              "name": "นมชมพู",
+              "name": "Pink Milk | นมชมพู",
               "price": 85,
               "img": "images/noncoffee/pink-milk.jpg"
             },
             {
-              "name": "นมข้าวโพด",
+              "name": "Corn Milk | นมข้าวโพด",
               "price": 35
             }
           ]
@@ -285,47 +271,39 @@
           "title": "Smoothies",
           "items": [
             {
-              "name": "Strawberry smoothies",
+              "name": "Strawberry Smoothies | สตรอเบอร์รี่สมูทตี้",
               "price": 110,
-              "note": "สตอเบอร์รี่ สมูทตี้",
               "img": "images/noncoffee/strawberry-smoothies.jpg"
             },
             {
-              "name": "Mix Berries Smoothies",
-              "price": 120,
-              "note": "มิกซ์เบอร์รี่ สมูทตี้"
+              "name": "Mix Berries Smoothies | มิกซ์เบอร์รี่สมูทตี้",
+              "price": 120
             },
             {
-              "name": "Blueberry smoothies",
+              "name": "Blueberry Smoothies | บลูเบอร์รี่สมูทตี้",
               "price": 100,
-              "note": "บลูเบอร์รี่ สมูทตี้",
               "img": "images/noncoffee/blueberry-smoothies.jpg"
             },
             {
-              "name": "Mango smoothies",
+              "name": "Mango Smoothies | มะม่วงสมูทตี้",
               "price": 120,
-              "note": "มะม่วง สมูทตี้",
               "img": "images/noncoffee/mango-smoothies.jpg"
             },
             {
-              "name": "Passion Fruit Smoothies",
+              "name": "Passion Fruit Smoothies | เสาวรสสมูทตี้",
+              "price": 100
+            },
+            {
+              "name": "Egg Fruit Smoothies | ม่อนไข่สมูทตี้",
+              "price": 120
+            },
+            {
+              "name": "Smoothies | สมูทตี้",
+              "price": 90
+            },
+            {
+              "name": "Watermelon 100% | น้ำแตงโม 100%",
               "price": 100,
-              "note": "เสาวรส สมูทตี้"
-            },
-            {
-              "name": "Egg Fruit Smoothies",
-              "price": 120,
-              "note": "ม่อนไข่สมูทตี้"
-            },
-            {
-              "name": "Smoothies",
-              "price": 90,
-              "note": "สมูทตี้"
-            },
-            {
-              "name": "Watermelon 100%",
-              "price": 100,
-              "note": "น้ำแตงโม 100%",
               "img": "images/noncoffee/watermelon-smoothies.jpg"
             }
           ]
@@ -334,35 +312,34 @@
           "title": "Soda & lemon",
           "items": [
             {
-              "name": "Iced Honey Lemon Sparkling",
+              "name": "Iced Honey Lemon Sparkling | น้ำมะนาวน้ำผึ้งโซดา",
               "price": 95,
-              "note": "น้ำมะนาวน้ำผึ้งโซดา",
               "img": "images/noncoffee/honey-lemon-sparkling.jpg"
             },
             {
-              "name": "Mojito",
+              "name": "Mojito | โมฮิโต้",
               "price": 100,
               "img": "images/noncoffee/mojito.jpg"
             },
             {
-              "name": "Italian Soda Strawberry",
+              "name": "Italian Soda Strawberry | อิตาเลียนโซดาสตรอเบอร์รี่",
               "price": 90,
               "img": "images/noncoffee/italian-soda-strawberry.jpg"
             },
             {
-              "name": "Italian Soda Strawberry lemon",
+              "name": "Italian Soda Strawberry Lemon | อิตาเลียนโซดาสตรอเบอร์รี่เลมอน",
               "price": 80
             },
             {
-              "name": "Italian Soda Blueberry",
+              "name": "Italian Soda Blueberry | อิตาเลียนโซดาบลูเบอร์รี่",
               "price": 80
             },
             {
-              "name": "Italian Soda Kiwi",
+              "name": "Italian Soda Kiwi | อิตาเลียนโซดากีวี",
               "price": 75
             },
             {
-              "name": "น้ำส้ม",
+              "name": "Orange Juice | น้ำส้ม",
               "price": 85
             }
           ]
@@ -371,28 +348,25 @@
           "title": "Soft drinks & water",
           "items": [
             {
-              "name": "Coke",
+              "name": "Coke | โค้ก",
               "price": 35
             },
             {
-              "name": "Soft drink (Large)",
+              "name": "Soft Drink (Large) | น้ำอัดลม (กระป๋องใหญ่)",
               "price": 30,
-              "note": "น้ำอัดลม(กระป๋องใหญ่)",
               "img": "images/noncoffee/soft-drink-large.jpg"
             },
             {
-              "name": "Soft drink (Small)",
-              "price": 25,
-              "note": "น้ำอัดลมกระป๋องเล็ก"
+              "name": "Soft Drink (Small) | น้ำอัดลม (กระป๋องเล็ก)",
+              "price": 25
             },
             {
-              "name": "น้ำโซดา",
+              "name": "Soda Water | น้ำโซดา",
               "price": 20
             },
             {
-              "name": "Mineral Water",
-              "price": 20,
-              "note": "น้ำดื่ม"
+              "name": "Mineral Water | น้ำดื่ม",
+              "price": 20
             }
           ]
         }
@@ -431,107 +405,106 @@
           "title": "Dessert",
           "items": [
             {
-              "name": "Basque Burnt Cheese cake",
+              "name": "Basque Burnt Cheesecake | บาสก์ชีสเค้ก",
               "price": 150
             },
             {
-              "name": "Biscoff Caramel Cheesecake",
+              "name": "Biscoff Caramel Cheesecake | ชีสเค้กบิสคอฟคาราเมล",
               "price": 180
             },
             {
-              "name": "Cheese cake - Chocolate Blend Oreo",
+              "name": "Cheesecake - Chocolate Blend Oreo | ชีสเค้กช็อกโกแลตโอรีโอ",
               "price": 180
             },
             {
-              "name": "Cheese cake - Chocolate Ganache",
+              "name": "Cheesecake - Chocolate Ganache | ชีสเค้กช็อกโกแลตกานาช",
               "price": 180
             },
             {
-              "name": "Cheese cake - Matcha Cranberries",
+              "name": "Cheesecake - Matcha Cranberries | ชีสเค้กมัทฉะแครนเบอร์รี่",
               "price": 180
             },
             {
-              "name": "Cheese cake - Matcha Chocolate Ganache",
+              "name": "Cheesecake - Matcha Chocolate Ganache | ชีสเค้กมัทฉะช็อกโกแลตกานาช",
               "price": 180
             },
             {
-              "name": "Chocolate Cake",
+              "name": "Chocolate Cake | เค้กช็อกโกแลต",
               "price": 150
             },
             {
-              "name": "Toffee Cake",
+              "name": "Toffee Cake | เค้กทอฟฟี่",
               "price": 90
             },
             {
-              "name": "Fruitcake",
+              "name": "Fruitcake | เค้กผลไม้",
               "price": 120
             },
             {
-              "name": "Caramel dark chocolate tart",
+              "name": "Caramel Dark Chocolate Tart | ทาร์ตดาร์กช็อกโกแลตคาราเมล",
               "price": 150
             },
             {
-              "name": "Caramel dark chocolate tart ถาด",
+              "name": "Caramel Dark Chocolate Tart (Tray) | ทาร์ตดาร์กช็อกโกแลตคาราเมล (ถาด)",
               "price": 550
             },
             {
-              "name": "Double Dark Chocolate Cookies Tart",
+              "name": "Double Dark Chocolate Cookies Tart | ทาร์ตคุกกี้ดับเบิลดาร์กช็อกโกแลต",
               "price": 100
             },
             {
-              "name": "Double Dark Chocolate Cookies",
+              "name": "Double Dark Chocolate Cookies | คุกกี้ดับเบิลดาร์กช็อกโกแลต",
               "price": 85
             },
             {
-              "name": "Plain Croissant",
+              "name": "Plain Croissant | ครัวซองต์",
               "price": 100
             },
             {
-              "name": "Plain Croissant ราดคาราเมล",
+              "name": "Plain Croissant Caramel | ครัวซองต์ราดคาราเมล",
               "price": 115
             },
             {
-              "name": "Plain Croissant ราดช็อกโกแลต",
+              "name": "Plain Croissant Chocolate | ครัวซองต์ราดช็อกโกแลต",
               "price": 120
             },
             {
-              "name": "Plain Croissant ham cheese",
+              "name": "Plain Croissant Ham Cheese | ครัวซองต์แฮมชีส",
               "price": 140
             },
             {
-              "name": "Croffle",
-              "price": 50,
-              "note": "ครอฟเฟิล"
+              "name": "Croffle | ครอฟเฟิล",
+              "price": 50
             },
             {
-              "name": "Croffle Caramel",
+              "name": "Croffle Caramel | ครอฟเฟิลคาราเมล",
               "price": 60
             },
             {
-              "name": "Croffle Chocolate",
+              "name": "Croffle Chocolate | ครอฟเฟิลช็อกโกแลต",
               "price": 70
             },
             {
-              "name": "มาชเมโล่ชอควอฟเฟิล",
+              "name": "Marshmallow Chocolate Waffle | มาร์ชแมลโลว์ช็อกโกแลตวาฟเฟิล",
               "price": 90,
               "hidden": true
             },
             {
-              "name": "Scone cranberries",
+              "name": "Scone Cranberries | สโคนแครนเบอร์รี่",
               "price": 60
             },
             {
-              "name": "Scone Kiwi",
+              "name": "Scone Kiwi | สโคนกีวี",
               "price": 60,
               "hidden": true
             },
             {
-              "name": "Scone Ham&Cheese",
+              "name": "Scone Ham & Cheese | สโคนแฮมชีส",
               "price": 60,
               "hidden": true
             },
             {
-              "name": "Cranberry Cream Cheese Bun",
+              "name": "Cranberry Cream Cheese Bun | ขนมปังครีมชีสแครนเบอร์รี่",
               "price": 80,
               "hidden": true
             }
@@ -541,32 +514,32 @@
           "title": "Dim Sum",
           "items": [
             {
-              "name": "ขนมจีบหมู (4 ลูก)",
+              "name": "Pork Shumai (4 pcs) | ขนมจีบหมู (4 ลูก)",
               "price": 55
             },
             {
-              "name": "ขนมจีบกุ้ง (3 ลูก)",
+              "name": "Shrimp Shumai (3 pcs) | ขนมจีบกุ้ง (3 ลูก)",
               "price": 65
             },
             {
-              "name": "สาหร่ายห่อกุ้ง (3 ลูก)",
+              "name": "Seaweed Shrimp Roll (3 pcs) | สาหร่ายห่อกุ้ง (3 ลูก)",
               "price": 65
             },
             {
-              "name": "แฮกึ๊น 3 ชิ้น",
+              "name": "Hae Kuen Shrimp Roll (3 pcs) | แฮกึ๊น (3 ชิ้น)",
               "price": 65,
               "hidden": true
             },
             {
-              "name": "ซาลาเปาหมูแดง",
+              "name": "BBQ Pork Bun | ซาลาเปาหมูแดง",
               "price": 45
             },
             {
-              "name": "ซาลาเปาหมูสับไข่ต้ม",
+              "name": "Pork & Egg Bun | ซาลาเปาหมูสับไข่ต้ม",
               "price": 45
             },
             {
-              "name": "ซาลาเปาคัสตาร์ดไข่เค็ม",
+              "name": "Salted Egg Custard Bun | ซาลาเปาคัสตาร์ดไข่เค็ม",
               "price": 45
             }
           ]
@@ -575,24 +548,24 @@
           "title": "Others",
           "items": [
             {
-              "name": "Sandwich Ham Cheese",
+              "name": "Sandwich Ham Cheese | แซนด์วิชแฮมชีส",
               "price": 60,
               "note": "อบร้อน on request"
             },
             {
-              "name": "Sandwich Ham",
+              "name": "Sandwich Ham | แซนด์วิชแฮม",
               "price": 30
             },
             {
-              "name": "BBQ Chicken Wing",
+              "name": "BBQ Chicken Wing | ปีกไก่บาร์บีคิว",
               "price": 150
             },
             {
-              "name": "ไข่ลวก",
+              "name": "Soft-Boiled Egg | ไข่ลวก",
               "price": 20
             },
             {
-              "name": "ไข่",
+              "name": "Egg | ไข่",
               "price": 10,
               "hidden": true
             }
