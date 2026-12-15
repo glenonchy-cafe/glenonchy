@@ -424,31 +424,130 @@
     },
     "bites": {
       "title": "Bites",
-      "intro": "Bakes, toasts and small plates to go with your cup.",
-      "placeholder": true,
+      "intro": "Cakes, bakes, dim sum and small plates to go with your cup.",
+      "_source": "Synced from Silom POS, Glenonchy branch: items sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Order = best sellers first.",
       "sections": [
         {
-          "title": "Bites",
+          "title": "Dessert",
           "items": [
             {
-              "name": "Bite item 1",
-              "price": "—",
-              "placeholder": true
+              "name": "Scone cranberries",
+              "price": 60
             },
             {
-              "name": "Bite item 2",
-              "price": "—",
-              "placeholder": true
+              "name": "Double Dark Chocolate Cookies",
+              "price": 85
             },
             {
-              "name": "Bite item 3",
-              "price": "—",
-              "placeholder": true
+              "name": "Caramel dark chocolate tart",
+              "price": 150
             },
             {
-              "name": "Bite item 4",
-              "price": "—",
-              "placeholder": true
+              "name": "Basque Burnt Cheese cake",
+              "price": 150
+            },
+            {
+              "name": "Croffle",
+              "price": 50,
+              "note": "ครอฟเฟิล"
+            },
+            {
+              "name": "Cheese cake - Chocolate Blend Oreo",
+              "price": 160
+            },
+            {
+              "name": "Plain Croissant",
+              "price": 100
+            },
+            {
+              "name": "Sandwich Ham",
+              "price": 30
+            },
+            {
+              "name": "Sandwich Ham Cheese",
+              "price": 60
+            },
+            {
+              "name": "Fruitcake",
+              "price": 120
+            },
+            {
+              "name": "Biscoff Caramel Cheesecake",
+              "price": 180
+            },
+            {
+              "name": "Toffee Cake",
+              "price": 80
+            },
+            {
+              "name": "Scone Kiwi",
+              "price": 60
+            },
+            {
+              "name": "Cranberry Cream Cheese Bun",
+              "price": 90
+            },
+            {
+              "name": "Double Dark Chocolate Cookies Tart",
+              "price": 100
+            },
+            {
+              "name": "Scone Ham&Cheese",
+              "price": 60
+            },
+            {
+              "name": "มาชเมโล่ชอควอฟเฟิล",
+              "price": 90
+            }
+          ]
+        },
+        {
+          "title": "Dim Sum",
+          "items": [
+            {
+              "name": "ขนมจีบกุ้ง (3 ลูก)",
+              "price": 65
+            },
+            {
+              "name": "ซาลาเปาหมูสับไข่ต้ม",
+              "price": 45
+            },
+            {
+              "name": "ขนมจีบหมู (4 ลูก)",
+              "price": 55
+            },
+            {
+              "name": "ซาลาเปาคัสตาร์ดไข่เค็ม",
+              "price": 45
+            },
+            {
+              "name": "สาหร่ายห่อกุ้ง (3 ลูก)",
+              "price": 65
+            },
+            {
+              "name": "ซาลาเปาหมูแดง",
+              "price": 45
+            },
+            {
+              "name": "แฮกึ๊น 3 ชิ้น",
+              "price": 65
+            }
+          ]
+        },
+        {
+          "title": "Others",
+          "items": [
+            {
+              "name": "ไข่ลวก",
+              "price": 20
+            },
+            {
+              "name": "ไข่",
+              "price": 10
+            },
+            {
+              "name": "BBQ Chicken Wing",
+              "price": 150
             }
           ]
         }
