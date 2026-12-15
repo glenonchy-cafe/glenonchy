@@ -30,9 +30,16 @@
     }
     (t.sections || []).forEach(function(s){
       h += '<div class="sec"><div class="sec-head"><h3>' + esc(s.title) + '</h3></div>';
+      var withImg = (s.items || []).some(function(it){ return it.img && !it.hidden; });
       (s.items || []).forEach(function(it){
         if (it.hidden) return;
-        h += '<div class="row' + (it.placeholder ? ' ph' : '') + '">' +
+        var thumb = '';
+        if (withImg){
+          thumb = it.img
+            ? '<img class="thumb" src="' + esc(it.img) + '" alt="' + esc(it.name) + '" loading="lazy">'
+            : '<span class="thumb blank" aria-hidden="true"></span>';
+        }
+        h += '<div class="row' + (it.placeholder ? ' ph' : '') + (withImg ? ' has-thumb' : '') + '">' + thumb +
           '<span class="name">' + esc(it.name) +
           (it.note ? '<span class="note">(' + esc(it.note) + ')</span>' : '') +
           (it.check ? '<span class="check" title="Price to confirm">check</span>' : '') +

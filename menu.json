@@ -140,39 +140,144 @@
     },
     "noncoffee": {
       "title": "Non-Coffee",
-      "intro": "Chocolate, matcha, teas and fresh fruit smoothies.",
+      "intro": "Chocolate, matcha, teas, milk, smoothies, sodas and soft drinks.",
       "sections": [
         {
-          "title": "Delicious alternatives",
+          "title": "Chocolate & cocoa",
           "items": [
             {
-              "name": "Chocolate · Cocoa",
-              "price": "110/85 · 130/95",
-              "check": true
+              "name": "Chocolate Signature",
+              "price": 130,
+              "note": "ชอคโกแลตซิกเนเจอร์",
+              "img": "images/noncoffee/chocolate-signature.jpg"
             },
             {
-              "name": "Matcha latte",
+              "name": "Cocoa",
+              "price": 95,
+              "note": "โกโก้",
+              "img": "images/noncoffee/cocoa.jpg"
+            },
+            {
+              "name": "Black Cocoa",
+              "price": 90
+            },
+            {
+              "name": "Salted Caramel Cocoa&Whipping",
+              "price": 120
+            },
+            {
+              "name": "ชาเขียวโกโก้",
               "price": 95
+            }
+          ]
+        },
+        {
+          "title": "Matcha & hojicha",
+          "items": [
+            {
+              "name": "Matcha Latte",
+              "price": 95,
+              "note": "มัทฉะลาเต้",
+              "img": "images/noncoffee/matcha-latte.jpg"
             },
             {
-              "name": "Strawberry milk",
-              "price": 85
+              "name": "Pure Matcha",
+              "price": 95,
+              "note": "เพียวมัทฉะ"
             },
             {
-              "name": "Black tea",
-              "price": 80
+              "name": "Dirty Matcha",
+              "price": 105
             },
             {
-              "name": "Milk tea",
-              "price": 85
+              "name": "Hojicha Latte",
+              "price": 95,
+              "note": "โฮจิฉะลาเต้"
             },
             {
-              "name": "Lemon tea",
-              "price": 85
+              "name": "Pure Hojicha",
+              "price": 95,
+              "note": "เพียวโฮจิฉะ"
+            }
+          ]
+        },
+        {
+          "title": "Tea",
+          "items": [
+            {
+              "name": "Thai Tea",
+              "price": 85,
+              "note": "ชาไทย แก้ว",
+              "img": "images/noncoffee/thai-tea.jpg"
             },
             {
-              "name": "Iced lemon / honey",
-              "price": "90 / 95"
+              "name": "ชาไทย Ready to drink",
+              "price": 75,
+              "img": "images/noncoffee/thai-tea-rtd.jpg"
+            },
+            {
+              "name": "Assam Black Tea",
+              "price": 80,
+              "note": "ชาดำอัสสัม"
+            },
+            {
+              "name": "Assam Milk Tea",
+              "price": 100,
+              "note": "ชาอัสสัมนม"
+            },
+            {
+              "name": "Green Tea",
+              "price": 65,
+              "note": "ชาเขียว"
+            },
+            {
+              "name": "Tea",
+              "price": 75,
+              "note": "ชา"
+            },
+            {
+              "name": "Flower tea",
+              "price": 70,
+              "note": "ชาผลไม้"
+            },
+            {
+              "name": "อู่หลง",
+              "price": 200
+            },
+            {
+              "name": "น้ำเก็กฮวย",
+              "price": 25,
+              "img": "images/noncoffee/chrysanthemum.jpg"
+            }
+          ]
+        },
+        {
+          "title": "Milk",
+          "items": [
+            {
+              "name": "Milk caramel",
+              "price": 85,
+              "note": "นม คาราเมล เย็น",
+              "img": "images/noncoffee/milk-caramel.jpg"
+            },
+            {
+              "name": "Biscoff caramel milk",
+              "price": 120
+            },
+            {
+              "name": "Fresh Milk",
+              "price": 80,
+              "note": "นมสด",
+              "img": "images/noncoffee/fresh-milk.jpg"
+            },
+            {
+              "name": "นมชมพู",
+              "price": 85,
+              "img": "images/noncoffee/pink-milk.jpg"
+            },
+            {
+              "name": "นมข้าวโพด",
+              "price": 35
             }
           ]
         },
@@ -180,16 +285,114 @@
           "title": "Smoothies",
           "items": [
             {
-              "name": "Strawberry / Mixed berry",
-              "price": "110 / 120"
+              "name": "Strawberry smoothies",
+              "price": 110,
+              "note": "สตอเบอร์รี่ สมูทตี้",
+              "img": "images/noncoffee/strawberry-smoothies.jpg"
+            },
+            {
+              "name": "Mix Berries Smoothies",
+              "price": 120,
+              "note": "มิกซ์เบอร์รี่ สมูทตี้"
+            },
+            {
+              "name": "Blueberry smoothies",
+              "price": 100,
+              "note": "บลูเบอร์รี่ สมูทตี้",
+              "img": "images/noncoffee/blueberry-smoothies.jpg"
+            },
+            {
+              "name": "Mango smoothies",
+              "price": 120,
+              "note": "มะม่วง สมูทตี้",
+              "img": "images/noncoffee/mango-smoothies.jpg"
+            },
+            {
+              "name": "Passion Fruit Smoothies",
+              "price": 100,
+              "note": "เสาวรส สมูทตี้"
+            },
+            {
+              "name": "Egg Fruit Smoothies",
+              "price": 120,
+              "note": "ม่อนไข่สมูทตี้"
+            },
+            {
+              "name": "Smoothies",
+              "price": 90,
+              "note": "สมูทตี้"
+            },
+            {
+              "name": "Watermelon 100%",
+              "price": 100,
+              "note": "น้ำแตงโม 100%",
+              "img": "images/noncoffee/watermelon-smoothies.jpg"
+            }
+          ]
+        },
+        {
+          "title": "Soda & lemon",
+          "items": [
+            {
+              "name": "Iced Honey Lemon Sparkling",
+              "price": 95,
+              "note": "น้ำมะนาวน้ำผึ้งโซดา",
+              "img": "images/noncoffee/honey-lemon-sparkling.jpg"
             },
             {
               "name": "Mojito",
-              "price": 100
+              "price": 100,
+              "img": "images/noncoffee/mojito.jpg"
             },
             {
-              "name": "Watermelon",
-              "price": 100
+              "name": "Italian Soda Strawberry",
+              "price": 90,
+              "img": "images/noncoffee/italian-soda-strawberry.jpg"
+            },
+            {
+              "name": "Italian Soda Strawberry lemon",
+              "price": 80
+            },
+            {
+              "name": "Italian Soda Blueberry",
+              "price": 80
+            },
+            {
+              "name": "Italian Soda Kiwi",
+              "price": 75
+            },
+            {
+              "name": "น้ำส้ม",
+              "price": 85
+            }
+          ]
+        },
+        {
+          "title": "Soft drinks & water",
+          "items": [
+            {
+              "name": "Coke",
+              "price": 35
+            },
+            {
+              "name": "Soft drink (Large)",
+              "price": 30,
+              "note": "น้ำอัดลม(กระป๋องใหญ่)",
+              "img": "images/noncoffee/soft-drink-large.jpg"
+            },
+            {
+              "name": "Soft drink (Small)",
+              "price": 25,
+              "note": "น้ำอัดลมกระป๋องเล็ก"
+            },
+            {
+              "name": "น้ำโซดา",
+              "price": 20
+            },
+            {
+              "name": "Mineral Water",
+              "price": 20,
+              "note": "น้ำดื่ม"
             }
           ]
         }
@@ -216,7 +419,8 @@
           "label": "Extra",
           "ml": "20 ml"
         }
-      ]
+      ],
+      "_source": "Synced from Silom POS, Glenonchy branch, category 'POS-Non Coffee' (the shop's main prices), 2026-12-15. name = English part of the POS name, note = Thai part."
     },
     "dimsum": {
       "title": "Dimsum",
