@@ -1,6 +1,6 @@
 (function(){
   // Tabs live in the URL hash (#coffee, #noncoffee, ...). Item data comes from menu.json.
-  var TABS = ['menu','coffee','noncoffee','dimsum','bites'];
+  var TABS = ['menu','coffee','noncoffee','bites'];
   var data = null;
   var list = document.getElementById('tab-list');
   var board = document.getElementById('tab-menu');
