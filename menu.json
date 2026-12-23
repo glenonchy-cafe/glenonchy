@@ -205,10 +205,10 @@
           "title": "Tea",
           "items": [
             {
-              "name": "Thai Tea",
+              "name": "Thai Milk Tea",
               "hot": 75,
               "cold": 85,
-              "note": "ชาไทย แก้ว",
+              "note": "ชาไทย",
               "img": "images/noncoffee/thai-tea.jpg"
             },
             {
