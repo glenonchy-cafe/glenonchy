@@ -206,7 +206,8 @@
           "items": [
             {
               "name": "Thai Tea",
-              "price": 85,
+              "hot": 75,
+              "cold": 85,
               "note": "ชาไทย แก้ว",
               "img": "images/noncoffee/thai-tea.jpg"
             },
