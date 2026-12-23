@@ -426,22 +426,33 @@
     "bites": {
       "title": "Bites",
       "intro": "Cakes, bakes, dim sum and small plates to go with your cup.",
-      "_source": "Synced from Silom POS (Sales by Product (PLU) report), Glenonchy branch: every product option sold 2026-06-16 to 2026-12-15 in POS-Dessert, Dimsum and Food. Options of one product sit together; groups ordered by sales. Options of a product (topping/flavour/size) are never hidden. hidden = no sales 2026-09-16 to 2026-12-15.",
+      "_source": "Synced from Silom POS, Glenonchy branch, 2026-12-23: categories POS-Dessert, Dimsum and Food. name = English part of the POS name, note = Thai part. img = the product photo from Silom (croissant and croffle variants share one photo). hidden = off the POS screen in Silom. 2026-12-15 list was from the Sales by Product (PLU) report.",
       "sections": [
         {
           "title": "Dessert",
           "items": [
             {
-              "name": "Basque Burnt Cheese cake",
-              "price": 150
+              "name": "Basque Burnt Cheesecake",
+              "price": 150,
+              "note": "ชีสเค้กหน้าไหม้",
+              "img": "images/bites/basque-cheesecake.jpg"
+            },
+            {
+              "name": "Basque Burnt Cheesecake tray (4 pcs)",
+              "price": 500,
+              "note": "ถาด 4 ชิ้น",
+              "img": "images/bites/basque-cheesecake.jpg"
             },
             {
               "name": "Biscoff Caramel Cheesecake",
-              "price": 180
+              "price": 180,
+              "note": "ชีสเค้กบิสคอฟคาราเมล",
+              "img": "images/bites/biscoff-cheesecake.jpg"
             },
             {
               "name": "Cheese cake - Chocolate Blend Oreo",
-              "price": 180
+              "price": 180,
+              "img": "images/bites/oreo-cheesecake.jpg"
             },
             {
               "name": "Cheese cake - Chocolate Ganache",
@@ -456,84 +467,146 @@
               "price": 180
             },
             {
+              "name": "Cheese cake - Hojicha",
+              "price": 180
+            },
+            {
+              "name": "Cheese cake Strawberry",
+              "price": 160
+            },
+            {
               "name": "Chocolate Cake",
               "price": 150
             },
             {
               "name": "Toffee Cake",
-              "price": 90
+              "price": 90,
+              "note": "เค้กทอฟฟี่",
+              "hidden": true
             },
             {
               "name": "Fruitcake",
-              "price": 120
+              "price": 120,
+              "note": "เค้กผลไม้",
+              "img": "images/bites/fruitcake.jpg"
             },
             {
-              "name": "Caramel dark chocolate tart",
-              "price": 150
+              "name": "Caramel Dark Chocolate Tart",
+              "price": 150,
+              "note": "ทาร์ตดาร์กช็อกโกแลตคาราเมล",
+              "img": "images/bites/caramel-chocolate-tart.jpg"
             },
             {
-              "name": "Caramel dark chocolate tart ถาด",
-              "price": 550
+              "name": "Caramel Dark Chocolate Tart tray (4 pcs)",
+              "price": 550,
+              "note": "ถาด 4 ชิ้น",
+              "img": "images/bites/caramel-chocolate-tart.jpg"
+            },
+            {
+              "name": "Black Sweet Tart",
+              "price": 170
+            },
+            {
+              "name": "Red Bean Matcha Tart",
+              "price": 170
+            },
+            {
+              "name": "Strawberry Tart",
+              "price": 170
+            },
+            {
+              "name": "Chocolate Cookie Tart",
+              "price": 160
             },
             {
               "name": "Double Dark Chocolate Cookies Tart",
-              "price": 100
+              "price": 100,
+              "note": "ทาร์ตคุกกี้ดับเบิลดาร์กช็อกโกแลต"
             },
             {
               "name": "Double Dark Chocolate Cookies",
-              "price": 85
+              "price": 85,
+              "note": "คุกกี้ดับเบิลดาร์กช็อกโกแลต",
+              "img": "images/bites/double-dark-chocolate-cookies.jpg"
             },
             {
               "name": "Plain Croissant",
-              "price": 100
+              "price": 100,
+              "note": "ครัวซองต์",
+              "img": "images/bites/croissant.jpg"
             },
             {
-              "name": "Plain Croissant ราดคาราเมล",
-              "price": 115
+              "name": "Plain Croissant Caramel",
+              "price": 115,
+              "note": "ครัวซองต์ราดคาราเมล",
+              "img": "images/bites/croissant.jpg"
             },
             {
-              "name": "Plain Croissant ราดช็อกโกแลต",
-              "price": 120
+              "name": "Plain Croissant Chocolate",
+              "price": 120,
+              "note": "ครัวซองต์ราดช็อกโกแลต",
+              "img": "images/bites/croissant.jpg"
             },
             {
-              "name": "Plain Croissant ham cheese",
-              "price": 140
+              "name": "Plain Croissant Chocolate + Caramel",
+              "price": 125,
+              "note": "ครัวซองต์ราดช็อกโกแลต+คาราเมล",
+              "img": "images/bites/croissant.jpg"
+            },
+            {
+              "name": "Plain Croissant Ham Cheese",
+              "price": 140,
+              "note": "ครัวซองต์แฮมชีส",
+              "img": "images/bites/croissant.jpg"
+            },
+            {
+              "name": "Croissant Chocolate",
+              "price": 150,
+              "note": "ครัวซองต์ช็อกโกแลต"
             },
             {
               "name": "Croffle",
               "price": 50,
-              "note": "ครอฟเฟิล"
+              "note": "ครอฟเฟิล",
+              "img": "images/bites/croffle.jpg"
             },
             {
               "name": "Croffle Caramel",
-              "price": 60
+              "price": 60,
+              "img": "images/bites/croffle.jpg"
             },
             {
               "name": "Croffle Chocolate",
-              "price": 70
+              "price": 70,
+              "img": "images/bites/croffle.jpg"
             },
             {
-              "name": "มาชเมโล่ชอควอฟเฟิล",
+              "name": "Marshmallow Chocolate Waffle",
               "price": 90,
-              "hidden": true
+              "note": "มาร์ชแมลโลว์ช็อกโกแลตวาฟเฟิล"
             },
             {
-              "name": "Scone cranberries",
-              "price": 60
+              "name": "Scone Cranberries",
+              "price": 60,
+              "note": "สโคนแครนเบอร์รี่",
+              "img": "images/bites/scone-cranberries.jpg"
             },
             {
               "name": "Scone Kiwi",
               "price": 60,
+              "note": "สโคนกีวี",
               "hidden": true
             },
             {
-              "name": "Scone Ham&Cheese",
+              "name": "Scone Ham & Cheese",
               "price": 60,
+              "note": "สโคนแฮมชีส",
               "hidden": true
             },
             {
               "name": "Cranberry Cream Cheese Bun",
               "price": 80,
+              "note": "ขนมปังครีมชีสแครนเบอร์รี่",
               "hidden": true
             }
           ]
@@ -542,33 +615,49 @@
           "title": "Dim Sum",
           "items": [
             {
-              "name": "ขนมจีบหมู (4 ลูก)",
-              "price": 55
+              "name": "Pork Shumai (4 pcs)",
+              "price": 55,
+              "note": "ขนมจีบหมู",
+              "img": "images/bites/pork-shumai.jpg"
             },
             {
-              "name": "ขนมจีบกุ้ง (3 ลูก)",
-              "price": 65
-            },
-            {
-              "name": "สาหร่ายห่อกุ้ง (3 ลูก)",
-              "price": 65
-            },
-            {
-              "name": "แฮกึ๊น 3 ชิ้น",
+              "name": "Shrimp Shumai (3 pcs)",
               "price": 65,
-              "hidden": true
+              "note": "ขนมจีบกุ้ง",
+              "img": "images/bites/shrimp-shumai.jpg"
             },
             {
-              "name": "ซาลาเปาหมูแดง",
-              "price": 45
+              "name": "Seaweed Shrimp Roll (3 pcs)",
+              "price": 65,
+              "note": "สาหร่ายห่อกุ้ง",
+              "img": "images/bites/seaweed-shrimp-roll.jpg"
             },
             {
-              "name": "ซาลาเปาหมูสับไข่ต้ม",
-              "price": 45
+              "name": "Hae Kuen Shrimp Roll (3 pcs)",
+              "price": 65,
+              "note": "แฮกึ๊น",
+              "img": "images/bites/hae-kuen.jpg"
             },
             {
-              "name": "ซาลาเปาคัสตาร์ดไข่เค็ม",
-              "price": 45
+              "name": "BBQ Pork Bun",
+              "price": 45,
+              "note": "ซาลาเปาหมูแดง"
+            },
+            {
+              "name": "Pork & Egg Bun",
+              "price": 45,
+              "note": "ซาลาเปาหมูสับไข่ต้ม",
+              "img": "images/bites/pork-egg-bun.jpg"
+            },
+            {
+              "name": "Salted Egg Custard Bun",
+              "price": 45,
+              "note": "ซาลาเปาคัสตาร์ดไข่เค็ม"
+            },
+            {
+              "name": "Pork & Egg Bun + Pork Shumai",
+              "price": 90,
+              "note": "ซาลาเปาหมูสับไข่ต้ม+ขนมจีบหมู"
             }
           ]
         },
@@ -578,7 +667,7 @@
             {
               "name": "Sandwich Ham Cheese",
               "price": 60,
-              "note": "อบร้อน on request"
+              "note": "แซนด์วิชแฮมชีส · อบร้อน on request"
             },
             {
               "name": "Sandwich Ham",
@@ -586,15 +675,18 @@
             },
             {
               "name": "BBQ Chicken Wing",
-              "price": 150
+              "price": 150,
+              "note": "ปีกไก่บาร์บีคิว"
             },
             {
-              "name": "ไข่ลวก",
-              "price": 20
+              "name": "Soft-Boiled Egg",
+              "price": 20,
+              "note": "ไข่ลวก"
             },
             {
-              "name": "ไข่",
+              "name": "Egg",
               "price": 10,
+              "note": "ไข่",
               "hidden": true
             }
           ]
